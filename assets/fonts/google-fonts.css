@@ -1,0 +1,14 @@
+@font-face {
+  font-family: 'Alex Brush';
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url('/assets/fonts/gf_c7de2199_SZc83FzrJKuqFbwMKk6EtUf57DtOmCc.woff2') format('woff2');
+}
+@font-face {
+  font-family: 'Della Respira';
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url('/assets/fonts/gf_704b8ffb_RLp5K5v44KaueWI6iEJQBiGPRfwSu6EuTHo.woff2') format('woff2');
+}

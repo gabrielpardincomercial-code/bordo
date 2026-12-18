@@ -1,0 +1,22 @@
+Options -Indexes
+DirectorySlash Off
+
+<IfModule mod_mime.c>
+  AddType text/javascript .mjs
+  AddType application/octet-stream .framercms
+  AddType font/woff2 .woff2
+</IfModule>
+
+<IfModule mod_rewrite.c>
+  RewriteEngine On
+
+  # Serve exact files directly
+  RewriteCond %{REQUEST_FILENAME} -f
+  RewriteRule ^ - [L]
+
+  # Serve <path>.html before directory checks (prevents 403 on /journal, etc.)
+  RewriteCond %{DOCUMENT_ROOT}/$1.html -f
+  RewriteRule ^(.+?)/?$ $1.html [L,QSA]
+</IfModule>
+
+ErrorDocument 404 /404.html
